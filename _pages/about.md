@@ -68,7 +68,7 @@ Also known as **knowin-kyeong** or team **Placeholder**.
 You can find some of my projects on my [GitHub](https://github.com/knowin-kyeong)!
 
 * Featured Projects:
-  * **Asahina**: A Self-steering Harness / Improving Non-stop / Autonomously![bannner](image.png)
+  * **Asahina**: A Self-steering Harness / Improving Non-stop / Autonomously![bannner](../assets/images/image.png)
   Private meta-competition project, will be released January 2027
 
   * **Yoisaki**: Private non-human AI agent for assignment solver and submitter.
