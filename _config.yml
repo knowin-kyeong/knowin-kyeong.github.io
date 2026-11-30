@@ -20,7 +20,7 @@ title                    : "knowin-kyeong"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Juwon Seo"
-description              : "An static website about me"
+description              : "A brief introduction about Juwon Seo, a.k.a knowin-kyeong."
 url                      : "https://juwon.isupmc.org"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -114,7 +114,7 @@ analytics:
 author:
   name             : "Juwon Seo"
   avatar           : "/assets/images/profile.jpg"
-  bio              : "Interested in RLs, LLMs, and other DL topics."
+  bio              : "Interested in RLs, Robotics, and other AIs."
   location         : "Gyeonggi-do, South Korea"
   email            : "juwon0718@snu.ac.kr"
   links:  
