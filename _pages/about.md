@@ -177,7 +177,7 @@ And more challenges that missed out on top 4% positions...
   <span style="color: gray; white-space: nowrap; margin-left: auto;">2026 Nov. - Present</span>
 </div>
 
-* Advised by Prof. **Hanbyul Joo** in the Visual Computing lab, Seoul National University
+* Advised by Prof. **Hanbyul Joo** in the Visual Computing lab, Seoul National University [Link](https://jhugestar.github.io/)
 
 ## Scholarships
 <div style="display: flex; flex-wrap: wrap; width: 100%; row-gap: 5px;">
