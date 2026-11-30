@@ -39,6 +39,7 @@ _site
 
 # CLAUDE
 /.omc
+extract-badges/.omc/
 CLAUDE.md
 
 # CV
