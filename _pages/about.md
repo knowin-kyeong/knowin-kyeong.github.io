@@ -107,6 +107,7 @@ You can find some of my projects on my [GitHub](https://github.com/knowin-kyeong
 </div>
 
 * Top 1.01% in the final Result (Final 11th) [(Link)](https://dacon.io/competitions/official/236767/overview/description)
+* 1M KRW training allowance received
 
 <br>
 
@@ -168,8 +169,15 @@ You can find some of my projects on my [GitHub](https://github.com/knowin-kyeong
 * Top 0.43% in the final Result (Awarded 4th) [(Link)](https://dacon.io/competitions/official/236647)
 * Bronze prize, 0.2M KRW awarded 
 
-## Experience
 And more challenges that missed out on top 4% positions...
+
+## Experience
+<div style="display: flex; flex-wrap: wrap; width: 100%; row-gap: 5px;">
+  <strong style="word-break: keep-all; max-width: 85%;">Undergraduate Research Internship</strong>
+  <span style="color: gray; white-space: nowrap; margin-left: auto;">2026 Nov. - Present</span>
+</div>
+
+* Advised by Prof. **Hanbyul Joo** in the Visual Computing lab, Seoul National University
 
 ## Scholarships
 <div style="display: flex; flex-wrap: wrap; width: 100%; row-gap: 5px;">
